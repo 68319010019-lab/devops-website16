@@ -1,0 +1,134 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Tahoma, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+/* กรอบเว็บไซต์ */
+.container {
+    margin: 15px;
+    border: 2px solid #168bd2;
+}
+
+/* ส่วนหัว */
+header {
+    background: linear-gradient(120deg, #087cc1, #62c4f5);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.logo {
+    background-color: white;
+    color: #087cc1;
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+header h1 {
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+header p {
+    font-size: 12px;
+}
+
+/* ปุ่ม */
+.btn {
+    display: inline-block;
+    background-color: white;
+    color: #087cc1;
+    padding: 8px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 11px;
+}
+
+/* เกี่ยวกับแผนก */
+.about {
+    background-color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.about h2 {
+    color: #087cc1;
+    font-size: 18px;
+}
+
+.about p {
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* หลักสูตร */
+.courses {
+    background-color: #f0f8ff;
+    text-align: center;
+    padding: 25px;
+}
+
+.courses h2 {
+    color: #087cc1;
+    font-size: 18px;
+}
+
+.course-list {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.course {
+    background-color: white;
+    width: 180px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 5px #b9dff5;
+    border-bottom: 2px solid #168bd2;
+}
+
+.course h3 {
+    color: #087cc1;
+    font-size: 13px;
+}
+
+.course p {
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.icon {
+    font-size: 25px;
+}
+
+/* ส่วนท้าย */
+footer {
+    background-color: #123b60;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 11px;
+}
+
+footer h3 {
+    font-size: 13px;
+}
+
+footer p {
+    margin: 7px;
+}
