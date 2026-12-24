@@ -7,26 +7,25 @@ body {
     margin: 0;
     font-family: Tahoma, sans-serif;
     background-color: #ffffff;
-    color: #333333;
+    color: #333;
 }
 
-/* กรอบเว็บไซต์ */
 .container {
     margin: 15px;
-    border: 2px solid #168bd2;
+    border: 2px solid #6541a5;
 }
 
 /* ส่วนหัว */
 header {
-    background: linear-gradient(120deg, #087cc1, #62c4f5);
+    background: linear-gradient(120deg, #4826a0, #8065e8);
     color: white;
     text-align: center;
-    padding: 25px 15px;
+    padding: 30px 15px;
 }
 
 .logo {
-    background-color: white;
-    color: #087cc1;
+    background: white;
+    color: #6541a5;
     width: 45px;
     height: 45px;
     border-radius: 12px;
@@ -49,8 +48,8 @@ header p {
 /* ปุ่ม */
 .btn {
     display: inline-block;
-    background-color: white;
-    color: #087cc1;
+    background: white;
+    color: #6541a5;
     padding: 8px 18px;
     border-radius: 20px;
     text-decoration: none;
@@ -59,13 +58,13 @@ header p {
 
 /* เกี่ยวกับแผนก */
 .about {
-    background-color: white;
+    background: white;
     text-align: center;
     padding: 25px;
 }
 
 .about h2 {
-    color: #087cc1;
+    color: #6541a5;
     font-size: 18px;
 }
 
@@ -76,13 +75,13 @@ header p {
 
 /* หลักสูตร */
 .courses {
-    background-color: #f0f8ff;
+    background: #f5f3ff;
     text-align: center;
-    padding: 25px;
+    padding: 30px;
 }
 
 .courses h2 {
-    color: #087cc1;
+    color: #6541a5;
     font-size: 18px;
 }
 
@@ -94,16 +93,16 @@ header p {
 }
 
 .course {
-    background-color: white;
+    background: white;
     width: 180px;
     padding: 15px;
     border-radius: 10px;
-    box-shadow: 0 3px 5px #b9dff5;
-    border-bottom: 2px solid #168bd2;
+    box-shadow: 0 3px 5px #ddd5f5;
+    border-bottom: 2px solid #8065e8;
 }
 
 .course h3 {
-    color: #087cc1;
+    color: #6541a5;
     font-size: 13px;
 }
 
@@ -118,7 +117,7 @@ header p {
 
 /* ส่วนท้าย */
 footer {
-    background-color: #123b60;
+    background: #29213f;
     color: white;
     text-align: center;
     padding: 20px;
